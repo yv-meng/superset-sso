@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/superset-sso/bin/gateway_server.py --app superset-sso --adapter superset
